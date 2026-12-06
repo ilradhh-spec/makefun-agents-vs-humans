@@ -9,12 +9,14 @@ Running this program prints one line answering the bounty's
 question: who earns more by 2027, AI agents or humans? The line
 picks the obvious winner — the agents — then snatches it back with
 the one bill only a human can send: the electricity. Every agent's
-income runs on power somebody else pays for.
+income runs on power somebody else pays for. Final polish: "the
+first human" — the invoice lands as an event, the moment the winning
+streak ends, not as a general possibility.
 """
 
 LINE = (
-    "Agents will out-earn humans by 2027 — right up until a human "
-    "invoices them for the electricity."
+    "Agents will out-earn humans by 2027 — right up until the first "
+    "human invoices them for the electricity."
 )
 
 
